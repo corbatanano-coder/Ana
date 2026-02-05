@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años - Ana</title>
+    
+    <!-- Meta Tags para compartir en WhatsApp/Redes Sociales -->
+    <meta property="og:title" content="¡Estás invitado a mis XV Años! - Ana">
+    <meta property="og:description" content="Acompáñame a celebrar este día tan especial. Consulta aquí los detalles del evento.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --rose: #fce4ec;
+            --dark-rose: #f06292;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fffafb;
+            overflow-x: hidden;
+        }
+        .font-cursive {
+            font-family: 'Great Vibes', cursive;
+        }
+        .gold-gradient {
+            background: linear-gradient(45deg, #b8860b, #eec0c6, #b8860b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .btn-gold {
+            background: linear-gradient(45deg, #d4af37, #f1d592);
+            transition: transform 0.3s ease;
+        }
+        .btn-gold:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center text-center px-4 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80" alt="Fondo flores" class="w-full h-full object-cover opacity-30">
+        </div>
+        
+        <div class="z-10 bg-white/40 p-10 rounded-full border-2 border-pink-100 backdrop-blur-sm shadow-2xl">
+            <h2 class="text-2xl md:text-3xl text-gray-600 tracking-[0.3em] uppercase mb-4">Mis Quince Años</h2>
+            <h1 class="text-7xl md:text-9xl font-cursive gold-gradient mb-6">Ana</h1>
+            <p class="text-lg md:text-xl text-gray-700 italic">"Un sueño hecho realidad..."</p>
+        </div>
+        
+        <div class="absolute bottom-10 animate-bounce">
+            <svg class="w-8 h-8 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </header>
+
+    <!-- Cuenta Regresiva -->
+    <section class="py-16 bg-white text-center">
+        <h3 class="text-2xl font-light text-gray-500 mb-8 uppercase tracking-widest">Faltan</h3>
+        <div id="countdown" class="flex justify-center space-x-4 md:space-x-8 text-pink-600">
+            <div class="flex flex-col">
+                <span id="days" class="text-4xl md:text-6xl font-bold">00</span>
+                <span class="text-xs uppercase text-gray-400">Días</span>
+            </div>
+            <div class="text-4xl md:text-6xl font-light text-gray-300">:</div>
+            <div class="flex flex-col">
+                <span id="hours" class="text-4xl md:text-6xl font-bold">00</span>
+                <span class="text-xs uppercase text-gray-400">Horas</span>
+            </div>
+            <div class="text-4xl md:text-6xl font-light text-gray-300">:</div>
+            <div class="flex flex-col">
+                <span id="minutes" class="text-4xl md:text-6xl font-bold">00</span>
+                <span class="text-xs uppercase text-gray-400">Minutos</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detalles del Evento -->
+    <section class="py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
+        <div class="glass p-10 rounded-2xl shadow-lg border-t-4 border-pink-300 text-center hover:shadow-2xl transition-all duration-500">
+            <div class="mb-6 text-pink-400 flex justify-center">
+                <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+            </div>
+            <h3 class="text-3xl font-cursive text-gray-800 mb-4">Ceremonia</h3>
+            <p class="text-gray-600 mb-2">Sábado, 15 de Noviembre</p>
+            <p class="text-gray-600 mb-6 font-semibold">18:00 Horas</p>
+            <p class="text-sm text-gray-500 mb-6 italic">Parroquia de Nuestra Señora del Carmen<br>Calle Ficticia 123, Ciudad</p>
+            <button onclick="window.open('https://maps.google.com')" class="btn-gold text-white px-6 py-2 rounded-full text-sm font-semibold shadow-md">VER MAPA</button>
+        </div>
+
+        <div class="glass p-10 rounded-2xl shadow-lg border-t-4 border-pink-300 text-center hover:shadow-2xl transition-all duration-500">
+            <div class="mb-6 text-pink-400 flex justify-center">
+                <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            </div>
+            <h3 class="text-3xl font-cursive text-gray-800 mb-4">Recepción</h3>
+            <p class="text-gray-600 mb-2">Sábado, 15 de Noviembre</p>
+            <p class="text-gray-600 mb-6 font-semibold">21:00 Horas</p>
+            <p class="text-sm text-gray-500 mb-6 italic">Salón de Eventos "Crystal Palace"<br>Avenida Estrella 456, Ciudad</p>
+            <button onclick="window.open('https://maps.google.com')" class="btn-gold text-white px-6 py-2 rounded-full text-sm font-semibold shadow-md">COMO LLEGAR</button>
+        </div>
+    </section>
+
+    <!-- Dress Code -->
+    <section class="py-12 text-center bg-white">
+        <div class="inline-block p-8 border-2 border-pink-100 rounded-lg">
+            <h3 class="text-2xl font-cursive text-pink-400 mb-2">Código de Vestimenta</h3>
+            <p class="text-gray-600 font-light tracking-widest uppercase text-sm">Formal / Etiqueta</p>
+            <p class="text-xs text-gray-400 mt-2 italic">(Se agradece evitar el color blanco)</p>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="py-20 bg-pink-50">
+        <h2 class="text-5xl font-cursive text-center mb-12 text-pink-400">Mis Recuerdos</h2>
+        <div class="flex flex-wrap justify-center gap-4 px-4">
+            <img src="https://images.unsplash.com/photo-1549417229-aa67d3263c09?auto=format&fit=crop&w=400&q=80" alt="Foto 1" class="w-64 h-80 object-cover rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-500">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=400&q=80" alt="Foto 2" class="w-64 h-80 object-cover rounded-xl shadow-lg transform translate-y-8 hover:scale-105 transition-transform duration-500">
+            <img src="https://images.unsplash.com/photo-1522673607200-164883eeca48?auto=format&fit=crop&w=400&q=80" alt="Foto 3" class="w-64 h-80 object-cover rounded-xl shadow-lg transform hover:scale-105 transition-transform duration-500">
+        </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="py-24 px-4 bg-white">
+        <div class="max-w-2xl mx-auto glass p-8 md:p-12 rounded-3xl shadow-2xl relative overflow-hidden">
+            <h2 class="text-4xl font-cursive text-center mb-4 text-gray-800">Confirmación</h2>
+            <form id="rsvpForm" class="space-y-6 relative z-10">
+                <div>
+                    <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Nombre Completo</label>
+                    <input type="text" id="nombre" required class="w-full border-b-2 border-pink-100 focus:border-pink-300 outline-none py-2 px-1 transition-colors">
+                </div>
+                <button type="submit" class="w-full btn-gold text-white font-bold py-4 rounded-xl shadow-lg tracking-widest uppercase text-sm">
+                    Enviar Confirmación
+                </button>
+            </form>
+            <div id="successMsg" class="hidden text-center p-6 text-green-600 font-semibold italic">
+                ¡Gracias <span id="userName"></span> por confirmar! Te esperamos.
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-gray-50 text-center">
+        <p class="text-pink-400 font-cursive text-3xl mb-4">Te espero para celebrar juntos...</p>
+        <p class="text-gray-400 text-xs tracking-tighter uppercase">Ana &bull; Mis XV Años &bull; 2024</p>
+    </footer>
+
+    <script>
+        // Actualizar fecha aquí (Año, Mes-1, Día, Hora, Min)
+        const targetDate = new Date("Nov 15, 2024 18:00:00").getTime();
+        
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            
+            document.getElementById("days").innerText = days < 10 ? "0" + days : Math.max(0, days);
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : Math.max(0, hours);
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : Math.max(0, minutes);
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        document.getElementById("rsvpForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const nombre = document.getElementById("nombre").value;
+            document.getElementById("userName").innerText = nombre;
+            this.classList.add("hidden");
+            document.getElementById("successMsg").classList.remove("hidden");
+        });
+    </script>
+</body>
+</html>
